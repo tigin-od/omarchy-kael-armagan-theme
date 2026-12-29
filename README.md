@@ -16,6 +16,7 @@ A cyberpunk theme for [Omarchy](https://omarchy.org) 4. Neon violet and cyan on 
 - **HUD top bar** (optional): 11 Quickshell plugins with numbered workspaces, a bracketed clock, `VOL` / `NET` / `BAT` readouts and custom neon icons.
 - **App icon set** (optional): a generator that redraws Omarchy's Papercraft icons as terminal tiles.
 - **Boot screens** (optional): matching disk-unlock, post-unlock and shutdown screens.
+- **Terminal wordmark** (optional): KAEL instead of the OMARCHY logo in Omarchy's install and update terminals.
 
 The bar plugins and icon set only switch on while this theme is active. Pick another theme and you get the stock look back.
 
@@ -139,6 +140,16 @@ The installer refuses to run unless your files match stock Omarchy 4.6.3, and it
 ```bash
 bash extras/boot/install.sh --restore
 ```
+
+### Terminal wordmark
+
+Omarchy prints a green OMARCHY logo and titles the window "Omarchy" whenever it opens an install or update terminal. This swaps both for a KAEL wordmark in the theme colors:
+
+```bash
+bash extras/terminal/install.sh
+```
+
+It only writes two small scripts to `~/.local/bin`, which comes before `/usr/bin` on Omarchy's PATH, so it needs no `sudo` and survives updates. Undo it with `bash extras/terminal/install.sh --remove`. The title change copies Omarchy's own launcher, so rerun the installer after big Omarchy updates.
 
 ### Terminal and Neovim tweaks
 

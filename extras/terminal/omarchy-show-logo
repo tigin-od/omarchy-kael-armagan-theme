@@ -1,0 +1,17 @@
+#!/bin/bash
+# Replaces Omarchy's green ASCII logo in its install/update terminals
+# with a KAEL wordmark in the kael-armagan palette.
+clear
+V=$'\033[38;2;176;38;255m'; C=$'\033[38;2;0;240;255m'; R=$'\033[38;2;255;0;51m'; N=$'\033[0m'
+lines=(
+"████    ████    ████████    ████████████  ████        "
+"████  ████    ████    ████  ████          ████        "
+"████████      ████████████  ██████████    ████        "
+"████  ████    ████    ████  ████          ████        "
+"████    ████  ████    ████  ████████████  ████████████"
+)
+cols=("$V" "$V" "$C" "$C" "$C")
+echo
+for i in "${!lines[@]}"; do printf '  %s%s%s\n' "${cols[$i]}" "${lines[$i]}" "$N"; done
+printf '  %s▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀%s\n' "$R" "$N"
+printf '  %s// ARMAGAN%s\n\n' "$V" "$N"
