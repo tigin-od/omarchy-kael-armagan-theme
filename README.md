@@ -4,7 +4,7 @@
 
 A cyberpunk theme for [Omarchy](https://omarchy.org) 4. Neon violet and cyan on one side, blood red on the other, inspired by the Breach Protocol terminals of Cyberpunk 2077.
 
-![kael-armagan desktop](preview.jpg)
+![kael-armagan desktop with fastfetch](screenshots/desktop-fastfetch.png)
 
 > Türkçe: Omarchy 4 için siberpunk tema. Renkler, HUD tarzı üst bar, simge seti ve açılış ekranları.
 
@@ -47,6 +47,10 @@ Keep the installed folder named `kael-armagan`. The extras look for that name.
 
 ## Screenshots
 
+**Desktop**
+
+![Desktop with btop](screenshots/desktop-btop.png)
+
 **Top bar**
 
 ![Top bar close-up](screenshots/bar.png)
@@ -73,7 +77,7 @@ Keep the installed folder named `kael-armagan`. The extras look for that name.
 | --- | --- |
 | <img src="backgrounds/1-glitch-hex-matrix.jpg" alt="Glitch hex matrix wallpaper"> | <img src="backgrounds/2-night-city-breach.jpg" alt="Night city breach wallpaper"> |
 
-<sub>The image at the top combines a real capture of the bar with the wallpaper. The eye icon in the bar belongs to a personal widget that is not included. The unlock and post-unlock images are preview renders.</sub>
+<sub>The eye icon in the bar belongs to a personal widget that is not included. The unlock and post-unlock images are preview renders.</sub>
 
 ## Extras
 
