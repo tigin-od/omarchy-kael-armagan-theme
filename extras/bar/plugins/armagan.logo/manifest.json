@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "armagan.logo",
+  "name": "KAEL//ARMAGAN Logo",
+  "version": "1.0.0",
+  "author": "armagan",
+  "description": "Omarchy menu launcher with a custom logo in the kael-armagan theme",
+  "kinds": [
+    "bar-widget"
+  ],
+  "entryPoints": {
+    "barWidget": "BarWidget.qml"
+  },
+  "barWidget": {
+    "displayName": "KAEL//ARMAGAN Logo",
+    "description": "Launches the Omarchy menu",
+    "category": "Compositor",
+    "allowMultiple": false,
+    "defaultSection": "left"
+  }
+}

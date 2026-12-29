@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "armagan.hud-line",
+  "name": "HUD Line",
+  "version": "1.0.0",
+  "author": "armagan",
+  "description": "Thin neon underline beneath the top bar, only while the kael-armagan theme is active",
+  "kinds": ["service"],
+  "entryPoints": { "service": "Service.qml" }
+}

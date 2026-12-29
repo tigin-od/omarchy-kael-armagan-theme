@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "id": "armagan.hud-label",
+  "name": "HUD Label",
+  "version": "1.0.0",
+  "author": "armagan",
+  "description": "Cyberpunk terminal-style text tag for the bar (kael-armagan theme only)",
+  "kinds": ["bar-widget"],
+  "entryPoints": { "barWidget": "BarWidget.qml" },
+  "barWidget": { "displayName": "HUD Label", "description": "Terminal-style text tag", "category": "Tools", "allowMultiple": true, "defaultSection": "left" }
+}
