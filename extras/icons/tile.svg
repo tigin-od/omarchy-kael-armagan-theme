@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <title>Kael terminal tile</title>
+  <defs>
+    <path id="frame" d="M56 28H456L484 56V456L456 484H56L28 456V56Z"/>
+    <clipPath id="clip"><use href="#frame"/></clipPath>
+    <pattern id="scan" width="8" height="8" patternUnits="userSpaceOnUse">
+      <rect width="8" height="3" fill="#b026ff" fill-opacity="0.07"/>
+    </pattern>
+  </defs>
+  <use href="#frame" fill="#0d0612"/>
+  <rect width="512" height="512" fill="url(#scan)" clip-path="url(#clip)"/>
+  <use href="#frame" fill="none" stroke="#b026ff" stroke-opacity="0.45" stroke-width="6"/>
+  <g fill="none" stroke-width="8">
+    <path d="M28 108V56L56 28H108M484 404V456L456 484H404" stroke="#00f0ff"/>
+    <path d="M404 28H456L484 56V108M108 484H56L28 456V404" stroke="#ff0033"/>
+  </g>
+  <rect x="392" y="58" width="14" height="14" fill="#b026ff"/>
+  <rect x="414" y="58" width="14" height="14" fill="#b026ff" fill-opacity="0.6"/>
+  <rect x="436" y="58" width="14" height="14" fill="#b026ff" fill-opacity="0.3"/>
+</svg>

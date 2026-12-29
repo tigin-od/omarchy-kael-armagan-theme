@@ -1,0 +1,35 @@
+#!/usr/bin/python3 -I
+
+# omarchy:summary=Render the themed Omarchy shutdown icon PNG
+# omarchy:args=<accent> <output>
+# omarchy:hidden=true
+#
+# kael-armagan: the shutdown/reboot image is the fixed kael-armagan picture
+# (1920x1080, // mark and ARMAGAN wordmark), whatever the theme accent is.
+# omarchy-theme-set-splash-colors stages and publishes this output as
+# /var/lib/omarchy/login/shutdown.png, so a theme change keeps the picture.
+
+import re
+import shutil
+import sys
+
+SOURCE = "/usr/share/plymouth/themes/omarchy/shutdown.png"
+
+
+def main() -> int:
+  if len(sys.argv) != 3:
+    print("Usage: omarchy-theme-set-splash-icon <accent> <output>", file=sys.stderr)
+    return 1
+  accent_hex = sys.argv[1].lstrip("#").lower()
+  if not re.fullmatch(r"[0-9a-f]{6}", accent_hex):
+    print(
+        f"omarchy-theme-set-splash-icon: expected six hex digits, got '{sys.argv[1]}'",
+        file=sys.stderr,
+    )
+    return 1
+  shutil.copyfile(SOURCE, sys.argv[2])
+  return 0
+
+
+if __name__ == "__main__":
+  raise SystemExit(main())

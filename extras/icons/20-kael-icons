@@ -1,0 +1,21 @@
+#!/bin/bash
+# Kael icon set follows the kael-armagan theme.
+# Entering kael-armagan: remember the icon set in use and switch to Kael.
+# Leaving kael-armagan while Kael is the set: restore the remembered set.
+set -u
+THEME="${1:-}"
+[[ -n $THEME ]] || THEME=$(cat ~/.local/state/omarchy/current/theme.name 2>/dev/null)
+STATE=~/.local/state/omarchy/kael-icons-prev
+CUR=$(omarchy-icons-current --id)
+if [[ $THEME == "kael-armagan" ]]; then
+  if [[ $CUR != "kael" ]]; then
+    printf '%s\n' "$CUR" >"$STATE"
+    omarchy-icons-set kael >/dev/null 2>&1 || true
+  fi
+else
+  if [[ $CUR == "kael" ]]; then
+    PREV=$(cat "$STATE" 2>/dev/null)
+    [[ -n $PREV && $PREV != "kael" ]] || PREV=papercraft
+    omarchy-icons-set "$PREV" >/dev/null 2>&1 || true
+  fi
+fi
