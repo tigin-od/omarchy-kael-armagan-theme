@@ -1,10 +1,22 @@
-<img src="extras/bar/plugins/armagan.logo/kael-armagan-logo.svg" width="64" alt="kael-armagan logo">
+<div align="center">
+
+<img src="extras/bar/plugins/armagan.logo/kael-armagan-logo.svg" width="88" alt="KAEL // ARMAGAN logo">
 
 # KAEL // ARMAGAN
 
 A cyberpunk theme for [Omarchy](https://omarchy.org) 4. Neon violet and cyan on one side, blood red on the other, inspired by the Breach Protocol terminals of Cyberpunk 2077.
 
-![kael-armagan desktop with fastfetch](screenshots/desktop-fastfetch.png)
+[![License: MIT](https://img.shields.io/badge/License-MIT-b026ff?style=flat-square&labelColor=050008)](LICENSE)
+[![Omarchy 4.6.3](https://img.shields.io/badge/Omarchy-4.6.3-00f0ff?style=flat-square&labelColor=050008)](https://omarchy.org)
+[![Hyprland 0.57.2](https://img.shields.io/badge/Hyprland-0.57.2-ff0033?style=flat-square&labelColor=050008)](https://hyprland.org)
+
+<img src="preview.jpg" width="920" alt="kael-armagan desktop preview with the HUD bar and hex-matrix wallpaper">
+
+</div>
+
+```bash
+omarchy theme install https://github.com/tigin-od/omarchy-kael-armagan-theme.git
+```
 
 > Türkçe: Omarchy 4 için siberpunk tema. Renkler, HUD tarzı üst bar, simge seti ve açılış ekranları.
 
@@ -24,17 +36,17 @@ The bar plugins and icon set only switch on while this theme is active. Pick ano
 
 | | Name | Hex | Use |
 | --- | --- | --- | --- |
-| ![](https://placehold.co/16x16/050008/050008.png) | Background | `#050008` | Near-black base |
-| ![](https://placehold.co/16x16/160a1c/160a1c.png) | Surface | `#160a1c` | Raised panels |
-| ![](https://placehold.co/16x16/eceaf5/eceaf5.png) | Foreground | `#eceaf5` | Main text |
-| ![](https://placehold.co/16x16/8b7a9c/8b7a9c.png) | Muted | `#8b7a9c` | Secondary text |
-| ![](https://placehold.co/16x16/ff0033/ff0033.png) | Blood red | `#ff0033` | Accent, active states, errors |
-| ![](https://placehold.co/16x16/b026ff/b026ff.png) | Violet | `#b026ff` | Frames and borders |
-| ![](https://placehold.co/16x16/00f0ff/00f0ff.png) | Cyan | `#00f0ff` | Focus, hover, readouts |
-| ![](https://placehold.co/16x16/fcee0a/fcee0a.png) | Yellow | `#fcee0a` | Warnings |
-| ![](https://placehold.co/16x16/45e6a8/45e6a8.png) | Green | `#45e6a8` | Charging, success |
-| ![](https://placehold.co/16x16/9b7bff/9b7bff.png) | Periwinkle | `#9b7bff` | Blue slot |
-| ![](https://placehold.co/16x16/6b0015/6b0015.png) | Crimson | `#6b0015` | Selection |
+| <img src="docs/palette/050008.png" width="16" height="16" alt=""> | Background | `#050008` | Near-black base |
+| <img src="docs/palette/160a1c.png" width="16" height="16" alt=""> | Surface | `#160a1c` | Raised panels |
+| <img src="docs/palette/eceaf5.png" width="16" height="16" alt=""> | Foreground | `#eceaf5` | Main text |
+| <img src="docs/palette/8b7a9c.png" width="16" height="16" alt=""> | Muted | `#8b7a9c` | Secondary text |
+| <img src="docs/palette/ff0033.png" width="16" height="16" alt=""> | Blood red | `#ff0033` | Accent, active states, errors |
+| <img src="docs/palette/b026ff.png" width="16" height="16" alt=""> | Violet | `#b026ff` | Frames and borders |
+| <img src="docs/palette/00f0ff.png" width="16" height="16" alt=""> | Cyan | `#00f0ff` | Focus, hover, readouts |
+| <img src="docs/palette/fcee0a.png" width="16" height="16" alt=""> | Yellow | `#fcee0a` | Warnings |
+| <img src="docs/palette/45e6a8.png" width="16" height="16" alt=""> | Green | `#45e6a8` | Charging, success |
+| <img src="docs/palette/9b7bff.png" width="16" height="16" alt=""> | Periwinkle | `#9b7bff` | Blue slot |
+| <img src="docs/palette/6b0015.png" width="16" height="16" alt=""> | Crimson | `#6b0015` | Selection |
 
 ## Install
 
@@ -48,35 +60,87 @@ Keep the installed folder named `kael-armagan`. The extras look for that name.
 
 ## Screenshots
 
-**Desktop**
-
-![Desktop with btop](screenshots/desktop-btop.png)
-
-**Top bar**
-
-![Top bar close-up](screenshots/bar.png)
-
-| Weather | Weather icons | Readout states |
-| --- | --- | --- |
-| <img src="screenshots/weather.png" width="360" alt="Weather panel"> | <img src="screenshots/weather-icons.png" width="260" alt="Weather icons"> | <img src="screenshots/bar-states.png" width="180" alt="Volume, network and battery states"> |
-
-**App icons**
-
-![Launcher with the Kael icon set](screenshots/launcher.png)
-
-![Part of the generated icon set](screenshots/icons.jpg)
-
-**Boot screens**
-
-| Disk unlock | After unlock | Shutdown |
-| --- | --- | --- |
-| <img src="screenshots/boot-unlock.png" alt="Unlock screen"> | <img src="screenshots/boot-cover.png" alt="Post-unlock cover"> | <img src="extras/boot/shutdown.png" alt="Shutdown screen"> |
-
-**Wallpapers**
-
-| Glitch hex matrix | Night city breach |
-| --- | --- |
-| <img src="backgrounds/1-glitch-hex-matrix.jpg" alt="Glitch hex matrix wallpaper"> | <img src="backgrounds/2-night-city-breach.jpg" alt="Night city breach wallpaper"> |
+<table>
+  <tr>
+    <td colspan="3" width="50%" align="center">
+      <img src="screenshots/desktop-fastfetch.png" alt="Desktop with fastfetch" width="100%">
+      <br>
+      <sub>Desktop with fastfetch</sub>
+    </td>
+    <td colspan="3" width="50%" align="center">
+      <img src="screenshots/desktop-btop.png" alt="Desktop with btop" width="100%">
+      <br>
+      <sub>Desktop with btop</sub>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="6" align="center">
+      <img src="screenshots/bar.png" alt="Top bar close-up" width="100%">
+      <br>
+      <sub>Top bar close-up</sub>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" width="34%" align="center">
+      <img src="screenshots/weather.png" alt="Weather panel" width="100%">
+      <br>
+      <sub>Weather panel</sub>
+    </td>
+    <td colspan="2" width="33%" align="center">
+      <img src="screenshots/weather-icons.png" alt="Weather icons" width="100%">
+      <br>
+      <sub>Custom weather icons</sub>
+    </td>
+    <td colspan="2" width="33%" align="center">
+      <img src="screenshots/bar-states.png" alt="Volume, network and battery states" width="180">
+      <br>
+      <sub>Volume, network and battery states</sub>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="6" align="center">
+      <img src="screenshots/launcher.png" alt="Launcher with the Kael icon set" width="100%">
+      <br>
+      <sub>Launcher with the Kael icon set</sub>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="6" align="center">
+      <img src="screenshots/icons.jpg" alt="Part of the generated icon set" width="100%">
+      <br>
+      <sub>Part of the generated icon set</sub>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" width="34%" align="center">
+      <img src="screenshots/boot-unlock.png" alt="Disk unlock screen" width="100%">
+      <br>
+      <sub>Disk unlock</sub>
+    </td>
+    <td colspan="2" width="33%" align="center">
+      <img src="screenshots/boot-cover.png" alt="Post-unlock cover" width="100%">
+      <br>
+      <sub>After unlock</sub>
+    </td>
+    <td colspan="2" width="33%" align="center">
+      <img src="extras/boot/shutdown.png" alt="Shutdown screen" width="100%">
+      <br>
+      <sub>Shutdown</sub>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="3" width="50%" align="center">
+      <img src="backgrounds/1-glitch-hex-matrix.jpg" alt="Glitch hex matrix wallpaper" width="100%">
+      <br>
+      <sub>Wallpaper: glitch hex matrix</sub>
+    </td>
+    <td colspan="3" width="50%" align="center">
+      <img src="backgrounds/2-night-city-breach.jpg" alt="Night city breach wallpaper" width="100%">
+      <br>
+      <sub>Wallpaper: night city breach</sub>
+    </td>
+  </tr>
+</table>
 
 <sub>The eye icon in the bar belongs to a personal widget that is not included. The unlock and post-unlock images are preview renders.</sub>
 
