@@ -15,6 +15,8 @@ BarWidget {
   readonly property string label: String(setting("label", "SYS://ONLINE"))
   readonly property color labelColor: String(setting("color", "#00f0ff"))
   readonly property bool boxed: setting("boxed", false) === true
+  // Current account name, uppercased; never a hardcoded personal name.
+  readonly property string userName: String(Quickshell.env("USER") || Quickshell.env("LOGNAME") || "user").toUpperCase()
 
   FileView {
     path: (Quickshell.env("XDG_STATE_HOME") || Quickshell.env("HOME") + "/.local/state") + "/omarchy/current/theme.name"
@@ -43,7 +45,7 @@ BarWidget {
       id: labelText
       textFormat: Text.PlainText
       anchors.centerIn: parent
-      text: root.label === "@USER" ? String(Quickshell.env("USER") || "user").toUpperCase() : root.label
+      text: root.label === "@USER" ? root.userName : root.label
       color: root.labelColor
       font.family: root.bar ? root.bar.fontFamily : Style.font.family
       font.pixelSize: Style.font.bodySmall

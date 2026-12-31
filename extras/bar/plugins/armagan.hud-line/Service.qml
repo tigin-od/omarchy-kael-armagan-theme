@@ -12,6 +12,8 @@ Item {
 
   property string kaelThemeName: ""
   readonly property bool kael: root.kaelThemeName === "kael-armagan"
+  // Hidden together with the bar when the bar is toggled off (omarchy-toggle-bar).
+  readonly property bool barHidden: !!root.shell && !!root.shell.bar && root.shell.bar.barHidden === true
 
   FileView {
     path: (Quickshell.env("XDG_STATE_HOME") || Quickshell.env("HOME") + "/.local/state") + "/omarchy/current/theme.name"
@@ -28,10 +30,13 @@ Item {
       id: line
       required property var modelData
       screen: modelData
-      visible: root.kael
+      visible: root.kael && !root.barHidden
       color: "transparent"
       WlrLayershell.namespace: "kael-hud-line"
-      WlrLayershell.layer: WlrLayer.Overlay
+      // Top layer, same as the bar: Hyprland fades top-layer surfaces under a
+      // fullscreen window, so the line disappears together with the bar.
+      // On the overlay layer it stayed visible above fullscreen windows.
+      WlrLayershell.layer: WlrLayer.Top
       WlrLayershell.keyboardFocus: WlrKeyboardFocus.None
       exclusionMode: ExclusionMode.Ignore
       anchors { top: true; left: true; right: true }
